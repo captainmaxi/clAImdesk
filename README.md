@@ -34,3 +34,7 @@ Universelle Fristen werden als Tage ab dem Startdatum des jeweiligen Arbeitsschr
 ## Daten
 
 Alle Inhalte sind synthetisch. Änderungen werden ausschließlich im `localStorage` des Browsers unter `claimdesk-state-v1` gespeichert.
+
+## Standalone-Version
+
+Die Datei `claimdesk-standalone.html` ist eine statische Momentaufnahme des aktuellen Prototyps ohne Node.js und Server. Auf GitHub herunterladen und direkt im Browser öffnen.
